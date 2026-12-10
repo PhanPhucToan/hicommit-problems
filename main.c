@@ -4,7 +4,7 @@ int main() {
   long long tien=0;
   scanf("%d, &k");
  if (k<=50) {
-   tong tien = 1LL * 1678 * k;
+   tien = 1LL * 1678 * k;
  }
    else if (k<=100){
      tien = 50LL * 1678 + (k-50) * 1734;
