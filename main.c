@@ -3,8 +3,8 @@ int main() {
    int k;
   long long tien=0;
   scanf("%d, &k");
- if (k<=50) {
-   tongtien = 1LL * 1678 * k;}
+ if (k<=50) 
+   tongtien = 1LL * 1678 * k;
    else if (k<=100){
      tongtien = 50LL * 1678 * (k-50) * 1734;
    }
