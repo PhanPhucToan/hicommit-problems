@@ -2,7 +2,7 @@
 int main() {
    int k;
   long long tien=0;
-  scanf("%d, &k");
+  scanf("%d", &k);
  if (k<=50) {
    tien = 1LL * 1678 * k;
  }
